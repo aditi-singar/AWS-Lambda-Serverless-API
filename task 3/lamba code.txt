@@ -1,0 +1,19 @@
+
+
+import json
+
+def lambda_handler(event, context):
+
+    response = {
+        "message": "Hello! Welcome to my AWS Serverless API.",
+        "project": "AWS Lambda and API Gateway",
+        "status": "Success"
+    }
+
+    return {
+        "statusCode": 200,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": json.dumps(response)
+    }
